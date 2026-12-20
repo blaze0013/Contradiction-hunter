@@ -1,0 +1,12 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The same round and departure are reported in opposite orders.",
+  "possible_innocent_explanations": [
+    "A different round was remembered",
+    "The sequence was recalled imprecisely"
+  ],
+  "severity_hint": "medium",
+  "type": "sequence",
+  "normalized_a": "{\"id\":\"S1-F07\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"maya's last round\",\"subject\":\"maya's last round\",\"predicate\":\"before\",\"object\":\"daniel's departure\",\"attribute_name\":null,\"attribute_value\":null,\"before_event\":\"maya last round\",\"after_event\":\"daniel departure\",\"time\":null,\"location\":{\"raw\":\"\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":61,\"char_end\":117,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S2-F06\",\"statement_id\":\"S2\",\"speaker\":\"Daniel Rao\",\"kind\":\"event\",\"entity\":\"daniel's departure\",\"subject\":\"daniel's departure\",\"predicate\":\"before\",\"object\":\"maya's last round\",\"attribute_name\":null,\"attribute_value\":null,\"before_event\":\"daniel departure\",\"after_event\":\"maya last round\",\"time\":null,\"location\":{\"raw\":\"\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":73,\"char_end\":140,\"extraction_confidence\":0.95}"
+}

@@ -1,0 +1,16 @@
+.stApp { background: #101722; color: #e9eff8; }
+[data-testid="stSidebar"] { background: #182231; }
+h1, h2, h3 { letter-spacing: -.025em; }
+[data-testid="stMetric"] { background: #1c293b; padding: 1.1rem; border-radius: 12px; border: 1px solid #34445b; }
+.source-text { background: #1c293b; padding: 1.4rem; border: 1px solid #41536c; border-radius: 12px; line-height: 1.9; color: #edf3fc; }
+mark { background: #dce6f0; color: #152132; padding: .12rem .1rem; border-radius: 3px; }
+mark.fact-time { background: #cddff7; }
+mark.fact-place { background: #c4e9dc; }
+mark.fact-quantity { background: #e4d5f4; }
+mark.fact-attribute { background: #f7e1b9; }
+mark.fact-sequence-presence { background: #f3d3dc; }
+.fact-legend { display: flex; flex-wrap: wrap; gap: .65rem; margin: .7rem 0 1.2rem; }
+.fact-legend mark { padding: .25rem .65rem; }
+.source-text mark:focus { outline: 2px solid #fff; outline-offset: 2px; }
+[data-testid="stCaptionContainer"] { color: #bac9dc; }
+[data-testid="stTabs"] button { font-weight: 600; }

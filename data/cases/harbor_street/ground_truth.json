@@ -1,0 +1,105 @@
+{
+  "contradictions": [
+    {
+      "id": "G1",
+      "type": "time",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "I left the warehouse for home at 10:30 PM and did not return that night.",
+      "quote_b": "Maya was still on site at 11 PM; I watched her final departure at 11:15 PM on the camera.",
+      "description": "Different times for Maya's final departure; Daniel also reports her present at 11 PM."
+    },
+    {
+      "id": "G2",
+      "type": "quantity",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "At 9:10 PM, the dock group consisted of exactly two people.",
+      "quote_b": "At 9:10 PM, the dock group consisted of exactly one person.",
+      "description": "Different exact counts of the same dock group at 9:10 PM."
+    },
+    {
+      "id": "G3",
+      "type": "attribute",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "At 9:10 PM, the visitor beside the dock lamp wore a red jacket.",
+      "quote_b": "At 9:10 PM, the visitor beside the dock lamp wore a dark jacket.",
+      "description": "Different jacket colors for the identified visitor at the same time."
+    },
+    {
+      "id": "G4",
+      "type": "attribute",
+      "statement_a": "S1",
+      "statement_b": "S3",
+      "quote_a": "At 10:45 PM, the side gate was locked; I checked it on the remote camera from home.",
+      "quote_b": "At 10:45 PM, the side gate was open.",
+      "description": "Different side-gate states at 10:45 PM."
+    },
+    {
+      "id": "G5",
+      "type": "time",
+      "statement_a": "S1",
+      "statement_b": "S3",
+      "quote_a": "The single loading-bay crash happened at 10:20 PM, before I left.",
+      "quote_b": "I heard the single loading-bay crash at 10:45 PM; I checked the clock rather than estimating.",
+      "description": "Different times for the single crash, explicitly tied to Maya's departure."
+    },
+    {
+      "id": "G6",
+      "type": "attribute",
+      "statement_a": "S3",
+      "statement_b": "S4",
+      "quote_a": "At 9:00 PM, Karan's delivery van, marked with a triangle, was blue and parked on Harbor Street.",
+      "quote_b": "At 9:00 PM, my delivery van, marked with a triangle, was white and parked on Harbor Street.",
+      "description": "Different colors for the same marked delivery van."
+    },
+    {
+      "id": "G7",
+      "type": "presence",
+      "statement_a": "S2",
+      "statement_b": "S4",
+      "quote_a": "At 9:10 PM, people were present at the loading dock.",
+      "quote_b": "At 9:10 PM, nobody was present at the loading dock; I had a clear view.",
+      "description": "People present versus nobody present at the same dock and time."
+    },
+    {
+      "id": "G8",
+      "type": "sequence",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "My last round happened before Daniel's departure.",
+      "quote_b": "My departure happened before Maya's last round.",
+      "description": "Reversed order of the last round and Daniel's departure."
+    }
+  ],
+  "decoys": [
+    {
+      "id": "D1",
+      "type": "time",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "The routine radio check happened around 9 PM.",
+      "quote_b": "The routine radio check happened at 9:10 PM.",
+      "description": "Around 9 PM and 9:10 PM are compatible."
+    },
+    {
+      "id": "D2",
+      "type": "location",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "At 8:45 PM, the parcel trolley was in the warehouse.",
+      "quote_b": "At 8:45 PM, the parcel trolley was at the loading dock.",
+      "description": "The loading dock is inside the warehouse."
+    },
+    {
+      "id": "D3",
+      "type": "quantity",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "At 8:50 PM, a few people were in the depot queue.",
+      "quote_b": "At 8:50 PM, three people were in the depot queue.",
+      "description": "A few people includes three people."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S1-F03\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"dock group\",\"subject\":\"dock group\",\"predicate\":\"count\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"9:10 PM\",\"start\":\"2026-12-16T21:10:00\",\"end\":\"2026-12-16T21:10:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"loading dock\",\"canonical\":\"loading dock\",\"level\":\"room\"},\"quantity\":{\"raw\":\"two people\",\"value\":2.0,\"unit\":\"people\",\"approximate\":false},\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":110,\"char_end\":169,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S2-F09\",\"statement_id\":\"S2\",\"speaker\":\"Daniel Rao\",\"kind\":\"event\",\"entity\":\"depot queue\",\"subject\":\"depot queue\",\"predicate\":\"count\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"8:50 PM\",\"start\":\"2026-12-16T20:50:00\",\"end\":\"2026-12-16T20:50:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"depot\",\"canonical\":\"depot\",\"level\":\"building\"},\"quantity\":{\"raw\":\"three people\",\"value\":3.0,\"unit\":\"people\",\"approximate\":false},\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":450,\"char_end\":499,\"extraction_confidence\":0.95}"
+}

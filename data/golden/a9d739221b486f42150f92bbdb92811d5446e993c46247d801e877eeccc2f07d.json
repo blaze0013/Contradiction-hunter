@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The gate is described as locked and open at the same stated time.",
+  "possible_innocent_explanations": [
+    "Camera delay",
+    "Different gates were confused"
+  ],
+  "severity_hint": "medium"
+}

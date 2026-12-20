@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The accounts assign different times to Maya's final departure and disagree about her continued presence.",
+  "possible_innocent_explanations": [
+    "Different clock readings",
+    "Mistaken identification on the camera"
+  ],
+  "severity_hint": "medium"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "subject": "single loading-bay crash",
+    "predicate": "happened",
+    "object": null,
+    "time_raw": "10:45 PM",
+    "location_raw": "warehouse",
+    "quantity_raw": null,
+    "attributes": {},
+    "polarity": "affirmed",
+    "hedged": false,
+    "quote": "The single loading-bay crash startled me at 10:45 PM; I looked straight at the kitchen clock.",
+    "sentence_idx": 4,
+    "extraction_confidence": 0.95
+  },
+  {
+    "subject": "side gate",
+    "predicate": "state",
+    "object": null,
+    "time_raw": "10:45 PM",
+    "location_raw": "warehouse",
+    "quantity_raw": null,
+    "attributes": {
+      "gate_state": "open"
+    },
+    "polarity": "affirmed",
+    "hedged": false,
+    "quote": "When I looked out at 10:45 PM, the side gate was open.",
+    "sentence_idx": 5,
+    "extraction_confidence": 0.95
+  },
+  {
+    "subject": "Karan's marked delivery van",
+    "predicate": "appearance",
+    "object": null,
+    "time_raw": "9:00 PM",
+    "location_raw": "Harbor Street",
+    "quantity_raw": null,
+    "attributes": {
+      "vehicle_color": "blue"
+    },
+    "polarity": "affirmed",
+    "hedged": true,
+    "quote": "At 9:00 PM, I saw Karan's delivery van on Harbor Street; I recognized its triangle marking, and I think it was blue.",
+    "sentence_idx": 2,
+    "extraction_confidence": 0.95
+  }
+]

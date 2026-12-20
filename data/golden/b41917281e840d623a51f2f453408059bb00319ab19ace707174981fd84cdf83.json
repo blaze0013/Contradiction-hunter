@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The single loading-bay crash is placed at 10:20 PM and 10:45 PM.",
+  "possible_innocent_explanations": [
+    "Different clocks",
+    "A second sound was mistaken for the crash"
+  ],
+  "severity_hint": "medium"
+}

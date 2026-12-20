@@ -1,0 +1,86 @@
+{
+  "provenance": "Hand-authored synthetic adjudications for the natural-language rewrite; not live model observations. Identical planted relationships are retained; all other fixture pairs are annotated compatible for this demo.",
+  "pairs": [
+    {
+      "a": "S1-F02",
+      "b": "S2-F02",
+      "type": "time",
+      "explanation": "The accounts assign different times to Maya's final departure and disagree about her continued presence.",
+      "alternatives": [
+        "Different clock readings",
+        "Mistaken identification on the camera"
+      ]
+    },
+    {
+      "a": "S1-F03",
+      "b": "S2-F03",
+      "type": "quantity",
+      "explanation": "The same dock group at 9:10 PM is described as containing two people and one person.",
+      "alternatives": [
+        "An obscured person",
+        "Different viewing angles"
+      ]
+    },
+    {
+      "a": "S1-F04",
+      "b": "S2-F04",
+      "type": "attribute",
+      "verdict": "uncertain",
+      "explanation": "The jacket descriptions differ, but dark could describe a red jacket under poor lighting; the color comparison is uncertain.",
+      "alternatives": [
+        "Lighting changed perceived color",
+        "Different interpretations of dark"
+      ]
+    },
+    {
+      "a": "S1-F05",
+      "b": "S3-F02",
+      "type": "attribute",
+      "explanation": "The gate is described as locked and open at the same stated time.",
+      "alternatives": [
+        "Camera delay",
+        "Different gates were confused"
+      ]
+    },
+    {
+      "a": "S1-F06",
+      "b": "S3-F01",
+      "type": "time",
+      "explanation": "The single loading-bay crash is placed at 10:20 PM and 10:45 PM.",
+      "alternatives": [
+        "Different clocks",
+        "A second sound was mistaken for the crash"
+      ]
+    },
+    {
+      "a": "S3-F03",
+      "b": "S4-F03",
+      "type": "attribute",
+      "explanation": "The same triangle-marked delivery van is described as blue and white.",
+      "alternatives": [
+        "Lighting affected the appearance",
+        "Vehicle identity was mistaken"
+      ]
+    },
+    {
+      "a": "S2-F05",
+      "b": "S4-F02",
+      "type": "presence",
+      "explanation": "The statements affirm and deny people being present at the dock at 9:10 PM.",
+      "alternatives": [
+        "A temporary obstruction",
+        "A short timing difference"
+      ]
+    },
+    {
+      "a": "S1-F07",
+      "b": "S2-F06",
+      "type": "sequence",
+      "explanation": "The same round and departure are reported in opposite orders.",
+      "alternatives": [
+        "A different round was remembered",
+        "The sequence was recalled imprecisely"
+      ]
+    }
+  ]
+}

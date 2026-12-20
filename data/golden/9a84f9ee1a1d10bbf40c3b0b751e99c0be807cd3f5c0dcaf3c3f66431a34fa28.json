@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The same dock group at 9:10 PM is described as containing two people and one person.",
+  "possible_innocent_explanations": [
+    "An obscured person",
+    "Different viewing angles"
+  ],
+  "severity_hint": "medium"
+}

@@ -1,0 +1,105 @@
+{
+  "contradictions": [
+    {
+      "id": "G1",
+      "type": "time",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "I finally left for home at 10:30 PM and never went back that night.",
+      "quote_b": "Maybe the printer trouble distracted me.",
+      "description": "Different times for Maya's final departure; Daniel also reports her present at 11 PM."
+    },
+    {
+      "id": "G2",
+      "type": "quantity",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "When I checked the dock at 9:10 PM, I counted two people.",
+      "quote_b": "At 9:10 PM, I could see just one person in the dock group.",
+      "description": "Different exact counts of the same dock group at 9:10 PM."
+    },
+    {
+      "id": "G3",
+      "type": "attribute",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "I think the visitor beside the dock lamp at 9:10 PM wore a red jacket.",
+      "quote_b": "The visitor beside the dock lamp at 9:10 PM had a dark jacket, I think.",
+      "description": "Hedged red-versus-dark jacket descriptions for the same visitor at 9:10 PM; possible inconsistency for review, with color ambiguity."
+    },
+    {
+      "id": "G4",
+      "type": "attribute",
+      "statement_a": "S1",
+      "statement_b": "S3",
+      "quote_a": "From home, I checked the remote camera at 10:45 PM and saw the side gate locked.",
+      "quote_b": "When I looked out at 10:45 PM, the side gate was open.",
+      "description": "Different side-gate states at 10:45 PM."
+    },
+    {
+      "id": "G5",
+      "type": "time",
+      "statement_a": "S1",
+      "statement_b": "S3",
+      "quote_a": "The single loading-bay crash came at 10:20 PM, while I was still working.",
+      "quote_b": "The single loading-bay crash startled me at 10:45 PM; I looked straight at the kitchen clock.",
+      "description": "Different times for the single crash, explicitly tied to Maya's departure."
+    },
+    {
+      "id": "G6",
+      "type": "attribute",
+      "statement_a": "S3",
+      "statement_b": "S4",
+      "quote_a": "At 9:00 PM, I saw Karan's delivery van on Harbor Street; I recognized its triangle marking, and I think it was blue.",
+      "quote_b": "At 9:00 PM, my white delivery van was parked on Harbor Street with its triangle marking visible.",
+      "description": "Hedged blue versus white descriptions of Karan's triangle-marked van at 9:00 PM."
+    },
+    {
+      "id": "G7",
+      "type": "presence",
+      "statement_a": "S2",
+      "statement_b": "S4",
+      "quote_a": "There was definitely someone at the loading dock at 9:10 PM.",
+      "quote_b": "At 9:10 PM, I saw nobody at the loading dock, even though I had a clear view.",
+      "description": "People present versus nobody present at the same dock and time."
+    },
+    {
+      "id": "G8",
+      "type": "sequence",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "I finished my last round at 9:00 PM, before Daniel left.",
+      "quote_b": "I left at 9:15 PM; Maya had not started her last round when I went.",
+      "description": "Reversed order of the last round and Daniel's departure."
+    }
+  ],
+  "decoys": [
+    {
+      "id": "D1",
+      "type": "time",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "Around 9 PM, I did the routine radio check.",
+      "quote_b": "The routine radio check was at 9:10 PM, according to my log.",
+      "description": "Around 9 PM and 9:10 PM are compatible."
+    },
+    {
+      "id": "D2",
+      "type": "location",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "At 8:45 PM, I noticed the parcel trolley inside the warehouse.",
+      "quote_b": "Earlier, at 8:45 PM, I saw the parcel trolley at the loading dock.",
+      "description": "The loading dock is inside the warehouse."
+    },
+    {
+      "id": "D3",
+      "type": "quantity",
+      "statement_a": "S1",
+      "statement_b": "S2",
+      "quote_a": "At 8:50 PM, the depot camera showed a few people in its queue.",
+      "quote_b": "At 8:50 PM, I counted three people in the depot queue on the monitor.",
+      "description": "A few people includes three people."
+    }
+  ]
+}

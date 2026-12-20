@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The same round and departure are reported in opposite orders.",
+  "possible_innocent_explanations": [
+    "A different round was remembered",
+    "The sequence was recalled imprecisely"
+  ],
+  "severity_hint": "medium"
+}

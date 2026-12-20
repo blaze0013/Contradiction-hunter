@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S1-F09\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"parcel trolley\",\"subject\":\"parcel trolley\",\"predicate\":\"located\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"8:45 PM\",\"start\":\"2026-12-16T20:45:00\",\"end\":\"2026-12-16T20:45:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":480,\"char_end\":532,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S4-F03\",\"statement_id\":\"S4\",\"speaker\":\"Karan Mehta\",\"kind\":\"event\",\"entity\":\"karan's marked delivery van\",\"subject\":\"karan's marked delivery van\",\"predicate\":\"appearance\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"9:00 PM\",\"start\":\"2026-12-16T21:00:00\",\"end\":\"2026-12-16T21:00:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"Harbor Street\",\"canonical\":\"harbor street\",\"level\":\"street\"},\"quantity\":null,\"attributes\":{\"vehicle_color\":\"white\"},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":154,\"char_end\":245,\"extraction_confidence\":0.95}"
+}

@@ -1,0 +1,375 @@
+{
+  "provenance": "Hand-authored synthetic demo extraction fixtures, not measured model outputs. Never used as ground truth by the pipeline.",
+  "claims": {
+    "S1": [
+      {
+        "subject": "Maya's last round",
+        "predicate": "happened",
+        "object": null,
+        "time_raw": "9:00 PM",
+        "location_raw": null,
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "I finished my last round at 9:00 PM.",
+        "sentence_idx": 0,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "Maya Iyer",
+        "predicate": "final departure",
+        "object": null,
+        "time_raw": "10:30 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "I left the warehouse for home at 10:30 PM and did not return that night.",
+        "sentence_idx": 1,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "dock group",
+        "predicate": "count",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": "two people",
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:10 PM, the dock group consisted of exactly two people.",
+        "sentence_idx": 2,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "dock lamp visitor",
+        "predicate": "jacket",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": null,
+        "attributes": {
+          "jacket_color": "red"
+        },
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:10 PM, the visitor beside the dock lamp wore a red jacket.",
+        "sentence_idx": 3,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "side gate",
+        "predicate": "state",
+        "object": null,
+        "time_raw": "10:45 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {
+          "gate_state": "locked"
+        },
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 10:45 PM, the side gate was locked; I checked it on the remote camera from home.",
+        "sentence_idx": 4,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "single loading-bay crash",
+        "predicate": "happened",
+        "object": null,
+        "time_raw": "10:20 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "The single loading-bay crash happened at 10:20 PM, before I left.",
+        "sentence_idx": 5,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "Maya's last round",
+        "predicate": "before",
+        "object": "Daniel's departure",
+        "time_raw": null,
+        "location_raw": null,
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "My last round happened before Daniel's departure.",
+        "sentence_idx": 6,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "routine radio check",
+        "predicate": "happened",
+        "object": null,
+        "time_raw": "around 9 PM",
+        "location_raw": null,
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "The routine radio check happened around 9 PM.",
+        "sentence_idx": 7,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "parcel trolley",
+        "predicate": "located",
+        "object": null,
+        "time_raw": "8:45 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 8:45 PM, the parcel trolley was in the warehouse.",
+        "sentence_idx": 8,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "depot queue",
+        "predicate": "count",
+        "object": null,
+        "time_raw": "8:50 PM",
+        "location_raw": "depot",
+        "quantity_raw": "a few people",
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 8:50 PM, a few people were in the depot queue.",
+        "sentence_idx": 9,
+        "extraction_confidence": 0.95
+      }
+    ],
+    "S2": [
+      {
+        "subject": "Daniel Rao",
+        "predicate": "departure",
+        "object": null,
+        "time_raw": "9:15 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "I left the warehouse at 9:15 PM.",
+        "sentence_idx": 0,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "Maya Iyer",
+        "predicate": "final departure",
+        "object": null,
+        "time_raw": "11:15 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "Maya was still on site at 11 PM; I watched her final departure at 11:15 PM on the camera.",
+        "sentence_idx": 1,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "dock group",
+        "predicate": "count",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": "one person",
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:10 PM, the dock group consisted of exactly one person.",
+        "sentence_idx": 2,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "dock lamp visitor",
+        "predicate": "jacket",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": null,
+        "attributes": {
+          "jacket_color": "dark"
+        },
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:10 PM, the visitor beside the dock lamp wore a dark jacket.",
+        "sentence_idx": 3,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "dock people",
+        "predicate": "present",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:10 PM, people were present at the loading dock.",
+        "sentence_idx": 4,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "Daniel's departure",
+        "predicate": "before",
+        "object": "Maya's last round",
+        "time_raw": null,
+        "location_raw": null,
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "My departure happened before Maya's last round.",
+        "sentence_idx": 5,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "routine radio check",
+        "predicate": "happened",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": null,
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "The routine radio check happened at 9:10 PM.",
+        "sentence_idx": 6,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "parcel trolley",
+        "predicate": "located",
+        "object": null,
+        "time_raw": "8:45 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 8:45 PM, the parcel trolley was at the loading dock.",
+        "sentence_idx": 7,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "depot queue",
+        "predicate": "count",
+        "object": null,
+        "time_raw": "8:50 PM",
+        "location_raw": "depot",
+        "quantity_raw": "three people",
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 8:50 PM, three people were in the depot queue.",
+        "sentence_idx": 8,
+        "extraction_confidence": 0.95
+      }
+    ],
+    "S3": [
+      {
+        "subject": "single loading-bay crash",
+        "predicate": "happened",
+        "object": null,
+        "time_raw": "10:45 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "I heard the single loading-bay crash at 10:45 PM; I checked the clock rather than estimating.",
+        "sentence_idx": 0,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "side gate",
+        "predicate": "state",
+        "object": null,
+        "time_raw": "10:45 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {
+          "gate_state": "open"
+        },
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 10:45 PM, the side gate was open.",
+        "sentence_idx": 1,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "Karan's marked delivery van",
+        "predicate": "appearance",
+        "object": null,
+        "time_raw": "9:00 PM",
+        "location_raw": "Harbor Street",
+        "quantity_raw": null,
+        "attributes": {
+          "vehicle_color": "blue"
+        },
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:00 PM, Karan's delivery van, marked with a triangle, was blue and parked on Harbor Street.",
+        "sentence_idx": 2,
+        "extraction_confidence": 0.95
+      }
+    ],
+    "S4": [
+      {
+        "subject": "Karan Mehta",
+        "predicate": "present",
+        "object": null,
+        "time_raw": "8:30 PM to 9:30 PM",
+        "location_raw": "warehouse",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "I was at the warehouse from 8:30 PM to 9:30 PM, then drove straight to the depot.",
+        "sentence_idx": 0,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "dock people",
+        "predicate": "present",
+        "object": null,
+        "time_raw": "9:10 PM",
+        "location_raw": "loading dock",
+        "quantity_raw": null,
+        "attributes": {},
+        "polarity": "negated",
+        "hedged": false,
+        "quote": "At 9:10 PM, nobody was present at the loading dock; I had a clear view.",
+        "sentence_idx": 1,
+        "extraction_confidence": 0.95
+      },
+      {
+        "subject": "Karan's marked delivery van",
+        "predicate": "appearance",
+        "object": null,
+        "time_raw": "9:00 PM",
+        "location_raw": "Harbor Street",
+        "quantity_raw": null,
+        "attributes": {
+          "vehicle_color": "white"
+        },
+        "polarity": "affirmed",
+        "hedged": false,
+        "quote": "At 9:00 PM, my delivery van, marked with a triangle, was white and parked on Harbor Street.",
+        "sentence_idx": 2,
+        "extraction_confidence": 0.95
+      }
+    ]
+  }
+}

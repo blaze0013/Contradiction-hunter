@@ -1,0 +1,87 @@
+{
+  "id": "harbor_street",
+  "title": "Harbor Street Warehouse Break-in",
+  "summary": "Entirely fictional training scenario about four accounts of one warehouse evening. All names, places and events are invented.",
+  "date": "2026-12-16",
+  "fictional": true,
+  "statements": [
+    {
+      "id": "S1",
+      "speaker": "Maya Iyer",
+      "role": "security guard",
+      "date_given": "2026-12-19",
+      "text": "I finished my last round at 9:00 PM. I left the warehouse for home at 10:30 PM and did not return that night. At 9:10 PM, the dock group consisted of exactly two people. At 9:10 PM, the visitor beside the dock lamp wore a red jacket. At 10:45 PM, the side gate was locked; I checked it on the remote camera from home. The single loading-bay crash happened at 10:20 PM, before I left. My last round happened before Daniel's departure. The routine radio check happened around 9 PM. At 8:45 PM, the parcel trolley was in the warehouse. At 8:50 PM, a few people were in the depot queue."
+    },
+    {
+      "id": "S2",
+      "speaker": "Daniel Rao",
+      "role": "night-shift supervisor",
+      "date_given": "2026-12-19",
+      "text": "I left the warehouse at 9:15 PM. Maya was still on site at 11 PM; I watched her final departure at 11:15 PM on the camera. At 9:10 PM, the dock group consisted of exactly one person. At 9:10 PM, the visitor beside the dock lamp wore a dark jacket. At 9:10 PM, people were present at the loading dock. My departure happened before Maya's last round. The routine radio check happened at 9:10 PM. At 8:45 PM, the parcel trolley was at the loading dock. At 8:50 PM, three people were in the depot queue."
+    },
+    {
+      "id": "S3",
+      "speaker": "Priya Nair",
+      "role": "neighbor",
+      "date_given": "2026-12-19",
+      "text": "I heard the single loading-bay crash at 10:45 PM; I checked the clock rather than estimating. At 10:45 PM, the side gate was open. At 9:00 PM, Karan's delivery van, marked with a triangle, was blue and parked on Harbor Street."
+    },
+    {
+      "id": "S4",
+      "speaker": "Karan Mehta",
+      "role": "delivery driver",
+      "date_given": "2026-12-19",
+      "text": "I was at the warehouse from 8:30 PM to 9:30 PM, then drove straight to the depot. At 9:10 PM, nobody was present at the loading dock; I had a clear view. At 9:00 PM, my delivery van, marked with a triangle, was white and parked on Harbor Street."
+    }
+  ],
+  "entity_aliases": {
+    "maya": "maya iyer",
+    "ms. iyer": "maya iyer",
+    "iyer": "maya iyer",
+    "the guard": "maya iyer",
+    "security guard": "maya iyer",
+    "guard": "maya iyer",
+    "daniel": "daniel rao",
+    "karan": "karan mehta",
+    "mr. rao": "daniel rao",
+    "rao": "daniel rao",
+    "the manager": "daniel rao",
+    "visitor": "dock visitor",
+    "the visitor": "dock visitor",
+    "dock visitor": "dock visitor",
+    "person near the lamp": "dock visitor",
+    "visitor beside the dock lamp": "dock visitor",
+    "the van": "delivery van",
+    "van": "delivery van",
+    "delivery van": "delivery van",
+    "karan's delivery van": "delivery van",
+    "white delivery van": "delivery van",
+    "gate": "side gate",
+    "the side gate": "side gate",
+    "trolley": "parcel trolley",
+    "the parcel trolley": "parcel trolley",
+    "crash": "loading-bay crash",
+    "the loading-bay crash": "loading-bay crash",
+    "queue": "depot queue",
+    "the depot queue": "depot queue"
+  },
+  "location_aliases": {
+    "warehouse": "harbor street warehouse",
+    "the warehouse": "harbor street warehouse",
+    "loading dock": "loading dock",
+    "the loading dock": "loading dock",
+    "dock": "loading dock",
+    "harbor street": "harbor street",
+    "depot": "depot"
+  },
+  "location_levels": {
+    "harbor street warehouse": "building",
+    "loading dock": "room",
+    "harbor street": "street",
+    "depot": "building"
+  },
+  "location_parents": {
+    "loading dock": "harbor street warehouse",
+    "harbor street warehouse": "harbor street"
+  }
+}

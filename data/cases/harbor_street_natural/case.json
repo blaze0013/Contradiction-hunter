@@ -1,0 +1,87 @@
+{
+  "id": "harbor_street_natural",
+  "title": "Harbor Street Warehouse Break-in — Natural Statements",
+  "summary": "Entirely fictional alternate wording of the Harbor Street training scenario: four first-person accounts with uncertainty and irrelevant details. All names, places and events are invented.",
+  "date": "2026-12-16",
+  "fictional": true,
+  "statements": [
+    {
+      "id": "S1",
+      "speaker": "Maya Iyer",
+      "role": "security guard",
+      "date_given": "2026-12-19",
+      "text": "I remember wanting to get home because my tea had gone cold. I finished my last round at 9:00 PM, before Daniel left. Around 9 PM, I did the routine radio check. At 8:45 PM, I noticed the parcel trolley inside the warehouse. At 8:50 PM, the depot camera showed a few people in its queue. When I checked the dock at 9:10 PM, I counted two people. I think the visitor beside the dock lamp at 9:10 PM wore a red jacket. The single loading-bay crash came at 10:20 PM, while I was still working. I finally left for home at 10:30 PM and never went back that night. From home, I checked the remote camera at 10:45 PM and saw the side gate locked. Maybe I should have written everything down sooner."
+    },
+    {
+      "id": "S2",
+      "speaker": "Daniel Rao",
+      "role": "night-shift supervisor",
+      "date_given": "2026-12-19",
+      "text": "My shift was a muddle of delivery slips and a printer that kept jamming. I left at 9:15 PM; Maya had not started her last round when I went. The routine radio check was at 9:10 PM, according to my log. Earlier, at 8:45 PM, I saw the parcel trolley at the loading dock. At 8:50 PM, I counted three people in the depot queue on the monitor. At 9:10 PM, I could see just one person in the dock group. The visitor beside the dock lamp at 9:10 PM had a dark jacket, I think. There was definitely someone at the loading dock at 9:10 PM. I checked the camera again from home: Maya was still there at 11 PM, and I watched her final departure at 11:15 PM. Maybe the printer trouble distracted me."
+    },
+    {
+      "id": "S3",
+      "speaker": "Priya Nair",
+      "role": "neighbor",
+      "date_given": "2026-12-19",
+      "text": "I was staying next door that evening, trying to finish a jigsaw at the kitchen table. The window stuck whenever I tried to shut it, so I could hear the street quite clearly. At 9:00 PM, I saw Karan's delivery van on Harbor Street; I recognized its triangle marking, and I think it was blue. I went back to the puzzle and made another cup of tea. The single loading-bay crash startled me at 10:45 PM; I looked straight at the kitchen clock. When I looked out at 10:45 PM, the side gate was open. Maybe the streetlight made things look different, but that is how I remember them. I did not go outside to investigate the sound."
+    },
+    {
+      "id": "S4",
+      "speaker": "Karan Mehta",
+      "role": "delivery driver",
+      "date_given": "2026-12-19",
+      "text": "I had a delivery to finish and was worrying about a loose strap in the back. I stayed at the warehouse from 8:30 PM to 9:30 PM, then drove straight to the depot. At 9:00 PM, my white delivery van was parked on Harbor Street with its triangle marking visible. I remember that because I walked around it to check the strap before unloading. At 9:10 PM, I saw nobody at the loading dock, even though I had a clear view. I think I spent the rest of the wait sorting delivery slips in the cab. Maybe I should have brought a thicker coat; it felt cold once I stopped moving. Nothing about the paperwork seemed unusual to me at the time."
+    }
+  ],
+  "entity_aliases": {
+    "maya": "maya iyer",
+    "ms. iyer": "maya iyer",
+    "iyer": "maya iyer",
+    "the guard": "maya iyer",
+    "security guard": "maya iyer",
+    "guard": "maya iyer",
+    "daniel": "daniel rao",
+    "karan": "karan mehta",
+    "mr. rao": "daniel rao",
+    "rao": "daniel rao",
+    "the manager": "daniel rao",
+    "visitor": "dock visitor",
+    "the visitor": "dock visitor",
+    "dock visitor": "dock visitor",
+    "person near the lamp": "dock visitor",
+    "visitor beside the dock lamp": "dock visitor",
+    "the van": "delivery van",
+    "van": "delivery van",
+    "delivery van": "delivery van",
+    "karan's delivery van": "delivery van",
+    "white delivery van": "delivery van",
+    "gate": "side gate",
+    "the side gate": "side gate",
+    "trolley": "parcel trolley",
+    "the parcel trolley": "parcel trolley",
+    "crash": "loading-bay crash",
+    "the loading-bay crash": "loading-bay crash",
+    "queue": "depot queue",
+    "the depot queue": "depot queue"
+  },
+  "location_aliases": {
+    "warehouse": "harbor street warehouse",
+    "the warehouse": "harbor street warehouse",
+    "loading dock": "loading dock",
+    "the loading dock": "loading dock",
+    "dock": "loading dock",
+    "harbor street": "harbor street",
+    "depot": "depot"
+  },
+  "location_levels": {
+    "harbor street warehouse": "building",
+    "loading dock": "room",
+    "harbor street": "street",
+    "depot": "building"
+  },
+  "location_parents": {
+    "loading dock": "harbor street warehouse",
+    "harbor street warehouse": "harbor street"
+  }
+}

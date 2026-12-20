@@ -1,0 +1,9 @@
+{
+  "verdict": "uncertain",
+  "explanation": "The jacket descriptions differ, but dark could describe a red jacket under poor lighting; the color comparison is uncertain.",
+  "possible_innocent_explanations": [
+    "Lighting changed perceived color",
+    "Different interpretations of dark"
+  ],
+  "severity_hint": "medium"
+}

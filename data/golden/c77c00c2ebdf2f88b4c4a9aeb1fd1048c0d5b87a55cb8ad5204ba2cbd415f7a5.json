@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S1-F01\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"maya's last round\",\"subject\":\"maya's last round\",\"predicate\":\"happened\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"9:00 PM\",\"start\":\"2026-12-16T21:00:00\",\"end\":\"2026-12-16T21:00:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":null,\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":0,\"char_end\":36,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S3-F01\",\"statement_id\":\"S3\",\"speaker\":\"Priya Nair\",\"kind\":\"event\",\"entity\":\"single loading-bay crash\",\"subject\":\"single loading-bay crash\",\"predicate\":\"happened\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"10:45 PM\",\"start\":\"2026-12-16T22:45:00\",\"end\":\"2026-12-16T22:45:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":0,\"char_end\":93,\"extraction_confidence\":0.95}"
+}

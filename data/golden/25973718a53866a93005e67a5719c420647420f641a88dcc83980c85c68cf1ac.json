@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The same triangle-marked delivery van is described as blue and white.",
+  "possible_innocent_explanations": [
+    "Lighting affected the appearance",
+    "Vehicle identity was mistaken"
+  ],
+  "severity_hint": "medium"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S1-F09\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"parcel trolley\",\"subject\":\"parcel trolley\",\"predicate\":\"located\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"8:45 PM\",\"start\":\"2026-12-16T20:45:00\",\"end\":\"2026-12-16T20:45:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":162,\"char_end\":224,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S2-F06\",\"statement_id\":\"S2\",\"speaker\":\"Daniel Rao\",\"kind\":\"event\",\"entity\":\"daniel's departure\",\"subject\":\"daniel's departure\",\"predicate\":\"before\",\"object\":\"maya's last round\",\"attribute_name\":null,\"attribute_value\":null,\"before_event\":\"daniel departure\",\"after_event\":\"maya last round\",\"time\":null,\"location\":{\"raw\":\"\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":73,\"char_end\":140,\"extraction_confidence\":0.95}"
+}

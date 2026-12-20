@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S1-F07\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"maya's last round\",\"subject\":\"maya's last round\",\"predicate\":\"before\",\"object\":\"daniel's departure\",\"attribute_name\":null,\"attribute_value\":null,\"before_event\":\"maya's last round\",\"after_event\":\"daniel's departure\",\"time\":null,\"location\":null,\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":61,\"char_end\":117,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S2-F08\",\"statement_id\":\"S2\",\"speaker\":\"Daniel Rao\",\"kind\":\"event\",\"entity\":\"parcel trolley\",\"subject\":\"parcel trolley\",\"predicate\":\"located\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"8:45 PM\",\"start\":\"2026-12-16T20:45:00\",\"end\":\"2026-12-16T20:45:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"loading dock\",\"canonical\":\"loading dock\",\"level\":\"room\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":202,\"char_end\":268,\"extraction_confidence\":0.95}"
+}

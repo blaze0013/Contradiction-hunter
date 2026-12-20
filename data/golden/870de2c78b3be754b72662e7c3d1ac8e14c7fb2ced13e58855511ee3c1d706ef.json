@@ -1,0 +1,12 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The same triangle-marked delivery van is described as blue and white.",
+  "possible_innocent_explanations": [
+    "Lighting affected the appearance",
+    "Vehicle identity was mistaken"
+  ],
+  "severity_hint": "medium",
+  "type": "attribute",
+  "normalized_a": "{\"id\":\"S3-F03\",\"statement_id\":\"S3\",\"speaker\":\"Priya Nair\",\"subject\":\"karan's marked delivery van\",\"predicate\":\"appearance\",\"object\":null,\"time\":{\"raw\":\"9:00 PM\",\"start\":\"2026-12-16T21:00:00\",\"end\":\"2026-12-16T21:00:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"Harbor Street\",\"canonical\":\"harbor street\",\"level\":\"street\"},\"quantity\":null,\"attributes\":{\"vehicle_color\":\"blue\"},\"polarity\":\"affirmed\",\"hedged\":true,\"char_start\":174,\"char_end\":290,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S4-F03\",\"statement_id\":\"S4\",\"speaker\":\"Karan Mehta\",\"subject\":\"karan's marked delivery van\",\"predicate\":\"appearance\",\"object\":null,\"time\":{\"raw\":\"9:00 PM\",\"start\":\"2026-12-16T21:00:00\",\"end\":\"2026-12-16T21:00:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"Harbor Street\",\"canonical\":\"harbor street\",\"level\":\"street\"},\"quantity\":null,\"attributes\":{\"vehicle_color\":\"white\"},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":162,\"char_end\":258,\"extraction_confidence\":0.95}"
+}

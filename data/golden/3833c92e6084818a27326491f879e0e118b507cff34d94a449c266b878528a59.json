@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S2-F02\",\"statement_id\":\"S2\",\"speaker\":\"Daniel Rao\",\"subject\":\"maya iyer\",\"predicate\":\"final departure\",\"object\":null,\"time\":{\"raw\":\"11:15 PM\",\"start\":\"2026-12-16T23:15:00\",\"end\":\"2026-12-16T23:15:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":true,\"char_start\":647,\"char_end\":687,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S3-F02\",\"statement_id\":\"S3\",\"speaker\":\"Priya Nair\",\"subject\":\"side gate\",\"predicate\":\"state\",\"object\":null,\"time\":{\"raw\":\"10:45 PM\",\"start\":\"2026-12-16T22:45:00\",\"end\":\"2026-12-16T22:45:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{\"gate_state\":\"open\"},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":440,\"char_end\":494,\"extraction_confidence\":0.95}"
+}

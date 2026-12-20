@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S2-F01\",\"statement_id\":\"S2\",\"speaker\":\"Daniel Rao\",\"kind\":\"event\",\"entity\":\"daniel rao\",\"subject\":\"daniel rao\",\"predicate\":\"departure\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"9:15 PM\",\"start\":\"2026-12-16T21:15:00\",\"end\":\"2026-12-16T21:15:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":73,\"char_end\":140,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S4-F02\",\"statement_id\":\"S4\",\"speaker\":\"Karan Mehta\",\"kind\":\"event\",\"entity\":\"dock people\",\"subject\":\"dock people\",\"predicate\":\"present\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"9:10 PM\",\"start\":\"2026-12-16T21:10:00\",\"end\":\"2026-12-16T21:10:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"loading dock\",\"canonical\":\"loading dock\",\"level\":\"room\"},\"quantity\":null,\"attributes\":{},\"polarity\":\"negated\",\"hedged\":false,\"char_start\":339,\"char_end\":416,\"extraction_confidence\":0.95}"
+}

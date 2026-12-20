@@ -1,0 +1,9 @@
+{
+  "verdict": "compatible",
+  "explanation": "No incompatible claim annotated for this synthetic pair.",
+  "possible_innocent_explanations": [],
+  "severity_hint": "medium",
+  "type": null,
+  "normalized_a": "{\"id\":\"S1-F10\",\"statement_id\":\"S1\",\"speaker\":\"Maya Iyer\",\"kind\":\"event\",\"entity\":\"depot queue\",\"subject\":\"depot queue\",\"predicate\":\"count\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"8:50 PM\",\"start\":\"2026-12-16T20:50:00\",\"end\":\"2026-12-16T20:50:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"depot\",\"canonical\":\"depot\",\"level\":\"building\"},\"quantity\":{\"raw\":\"a few people\",\"value\":4.0,\"unit\":\"people\",\"approximate\":true},\"attributes\":{},\"polarity\":\"affirmed\",\"hedged\":true,\"char_start\":225,\"char_end\":287,\"extraction_confidence\":0.95}",
+  "normalized_b": "{\"id\":\"S3-F02\",\"statement_id\":\"S3\",\"speaker\":\"Priya Nair\",\"kind\":\"event\",\"entity\":\"side gate\",\"subject\":\"side gate\",\"predicate\":\"state\",\"object\":null,\"attribute_name\":null,\"attribute_value\":null,\"before_event\":null,\"after_event\":null,\"time\":{\"raw\":\"10:45 PM\",\"start\":\"2026-12-16T22:45:00\",\"end\":\"2026-12-16T22:45:00\",\"precision\":\"minute\",\"relative_to\":null},\"location\":{\"raw\":\"warehouse\",\"canonical\":\"harbor street warehouse\",\"level\":\"building\"},\"quantity\":null,\"attributes\":{\"gate_state\":\"open\"},\"polarity\":\"affirmed\",\"hedged\":false,\"char_start\":440,\"char_end\":494,\"extraction_confidence\":0.95}"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "inconsistent",
+  "explanation": "The statements affirm and deny people being present at the dock at 9:10 PM.",
+  "possible_innocent_explanations": [
+    "A temporary obstruction",
+    "A short timing difference"
+  ],
+  "severity_hint": "medium"
+}
